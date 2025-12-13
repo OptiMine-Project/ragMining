@@ -124,7 +124,7 @@ MYSQL_PASSWORD=your_password
 MYSQL_DATABASE=miningv
 
 # Server Configuration
-API_PORT=7000
+API_PORT=8000
 LOG_LEVEL=INFO
 
 # RAG Configuration
@@ -432,7 +432,7 @@ docker build -t mining-ai-service .
 ```bash
 docker run -d \
   --name mining-ai \
-  -p 7000:8000 \
+  -p 8000 \
   -e OPENAI_API_KEY=sk-your-key \
   -e MYSQL_HOST=host.docker.internal \
   -e MYSQL_USER=root \
@@ -448,7 +448,7 @@ services:
   mining-ai:
     build: .
     ports:
-      - "7000:8000"
+      - "8000"
     environment:
       - OPENAI_API_KEY=${OPENAI_API_KEY}
       - MYSQL_HOST=mysql
@@ -485,7 +485,7 @@ Import file `postman_collection.json` ke Postman untuk testing lengkap.
 
 | Variable | Default Value |
 |----------|---------------|
-| `baseUrl` | `http://localhost:7000` |
+| `baseUrl` | `http://localhost:8000` |
 
 ### Test Flow
 
