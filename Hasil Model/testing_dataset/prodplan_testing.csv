@@ -1,0 +1,8 @@
+road_condition,weather_condition,availability_pct,effective_capacity_ton_day,planned_output_ton
+1,4,75,256.09,77721
+1,4,99,1519.87,64325
+1,4,98,399.23,64325
+1,4,87,218.14,59578
+1,4,71,26.07,81761
+0,4,86,50.64,77721
+1,4,74,63.66,84764

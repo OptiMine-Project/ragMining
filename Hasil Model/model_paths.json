@@ -1,0 +1,6 @@
+{
+    "rainfall_mm": "/content/drive/MyDrive/Asah-Capstone Project!/Dataset Thingy/Modelling/Hasil Model/forecast_weather_xgboost_rainfall_mm.pkl",
+    "temperature_c": "/content/drive/MyDrive/Asah-Capstone Project!/Dataset Thingy/Modelling/Hasil Model/forecast_weather_xgboost_temperature_c.pkl",
+    "humidity_pct": "/content/drive/MyDrive/Asah-Capstone Project!/Dataset Thingy/Modelling/Hasil Model/forecast_weather_xgboost_humidity_pct.pkl",
+    "wind_speed_kmh": "/content/drive/MyDrive/Asah-Capstone Project!/Dataset Thingy/Modelling/Hasil Model/forecast_weather_xgboost_wind_speed_kmh.pkl"
+}

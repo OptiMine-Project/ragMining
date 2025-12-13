@@ -1,0 +1,50 @@
+# Environment & Secrets
+.env
+*.env
+!.env.example
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Logs & Cache
+logs/
+*.log
+.embedding_cache/
+
+# Scheduler (generated)
+scheduler_jobs.db
+scheduler_status.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Training outputs (optional - uncomment if too large)
+# Hasil Model/
+
+# Temporary files
+*.tmp
+*.bak
+
+
+postman_collection.json
+scheduler_jobs.db
+venv/
+scheduler_status.json
+
+README__DEPLOY.md
+README_GIT.md
+README_AI_SERVICE.md
+miningv.sql

@@ -1,0 +1,8 @@
+,mine_id,equipment_type,road_condition,weather_condition,availability_pct
+1193,MINE_3,Excavator,Good,Mendung,75
+1194,MINE_1,Dump Truck,Good,Mendung,99
+1195,MINE_1,Excavator,Good,Mendung,98
+1196,MINE_4,Excavator,Good,Mendung,87
+1197,MINE_2,Loader,Good,Mendung,71
+1198,MINE_3,Excavator,Fair,Mendung,86
+1199,MINE_5,Loader,Good,Mendung,74
